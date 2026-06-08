@@ -1,0 +1,30 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build debug main.c",
+            "type": "shell",
+            "command": "C:/msys64/mingw64/bin/gcc.exe",
+            "args": [
+                "-std=c99",
+                "-g",
+                "-O0",
+                "-Wall",
+                "-Wextra",
+                "-pedantic",
+                "${workspaceFolder}/main.c",
+                "-o",
+                "${workspaceFolder}/main.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": "$gcc",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Build main.c with debug symbols for GDB."
+        }
+    ]
+}
